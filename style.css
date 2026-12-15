@@ -1,0 +1,25 @@
+/* Layout: forest header, cream pages, one column that splits into cards */
+:root{--bg:#FAF6EC;--fg:#222222;--green:#1F4D36;--light:#D9EBD3;--card:#FFFFFF;--moon:#F4D77A;--muted:#4A4A4A;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:1.125rem/1.6 "Atkinson Hyperlegible",Verdana,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Trebuchet MS",sans-serif;color:var(--green);line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2.2rem,6vw,3.6rem);margin:0 0 .5rem}h2{font-size:1.7rem;margin:2.5rem 0 .75rem}h3{font-size:1.25rem;margin:0 0 .4rem}
+a{color:var(--green);text-underline-offset:3px}a:focus-visible{outline:3px solid #B35C00;outline-offset:2px}
+.wrap{max-width:62rem;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.skip{position:absolute;left:-999rem}.skip:focus{left:1rem;top:1rem;background:var(--card);padding:.5rem 1rem;z-index:5}
+header{background:var(--green);color:#fff;padding-block:.8rem}header .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between;align-items:center}
+header a{color:#fff;text-decoration:none}.brand{font:700 1.3rem "Bricolage Grotesque",sans-serif}
+nav ul{display:flex;flex-wrap:wrap;gap:.25rem;list-style:none;margin:0;padding:0}nav a{display:block;padding:.3rem .7rem;border-radius:2rem;font-size:1rem}
+nav a:hover{text-decoration:underline}nav a[aria-current]{background:var(--light);color:var(--green);font-weight:700}
+main{padding-block:2.5rem 3rem}p{max-width:65ch}.lead{font-size:1.3rem}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:center}figure{margin:0}figure svg{width:100%;height:auto;border-radius:1.5rem;display:block}figcaption,.small{font-size:.95rem;color:var(--muted)}
+.btn{display:inline-block;background:var(--green);color:#fff;padding:.7rem 1.3rem;border-radius:2rem;text-decoration:none;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem;margin:1.25rem 0}
+.card{background:var(--card);border-radius:1rem;padding:1.3rem;min-width:0}.tint{background:var(--light)}
+.num{font:800 3.2rem/1 "Bricolage Grotesque",sans-serif;color:var(--green);margin:0}
+.bar{margin:.9rem 0}.bar i{display:block;height:1.6rem;background:var(--green);border-radius:.4rem;margin-top:.3rem}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--card)}th,td{border:1px solid #8DBB8A;padding:.7rem;text-align:left}th{background:var(--light)}
+ol.steps{padding-left:1.4rem}ol.steps li{margin-bottom:.6rem}
+.ad{max-width:19rem;background:var(--green);color:#fff;border-radius:1.5rem;padding:1.5rem;text-align:center}.ad h3{color:#fff;font-size:1.8rem}.ad span{display:inline-block;background:var(--moon);color:#222;border-radius:2rem;padding:.4rem 1.2rem;font-weight:700}
+.cites{border-top:2px solid var(--light);margin-top:3rem;font-size:.95rem}.cites h2{font-size:1.2rem;margin-top:1.2rem}.cites li,.refs li{margin-bottom:.6rem;overflow-wrap:anywhere}
+footer{background:var(--light);padding-block:1.2rem;font-size:.95rem}
+@media(max-width:44rem){.hero{grid-template-columns:1fr}}
